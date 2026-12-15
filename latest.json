@@ -1,0 +1,8 @@
+{
+  "version": "2.0.5",
+  "build": 5,
+  "sha256": "d79807ad128b3365ffc61767bd3f35920717317ee22582fc17e1270fcd678698",
+  "url": "https://raw.githubusercontent.com/ollie871/twofold-releases/main/Twofold-2.0.5.zip",
+  "notes": "Sorts known services into categories automatically",
+  "date": "2026-12-15T10:01:37+00:00"
+}
